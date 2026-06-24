@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Quiz App</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Welcome Screen -->
+        <div id="welcome-screen">
+
+            <h1>Welcome To Quiz App</h1>
+
+            <button id="start-btn">
+                Start Quiz
+            </button>
+
+        </div>
+
+        <!-- Category Screen -->
+        <div id="category-screen"
+        class="hide">
+
+            <h2>Select Quiz Category</h2>
+
+            <button class="category-btn"
+            onclick="startCategoryQuiz('html')">
+                HTML Quiz
+            </button>
+
+            <button class="category-btn"
+            onclick="startCategoryQuiz('css')">
+                CSS Quiz
+            </button>
+
+            <button class="category-btn"
+            onclick="startCategoryQuiz('js')">
+                JavaScript Quiz
+            </button>
+
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen"
+        class="hide">
+
+            <h2 id="question">
+                Question
+            </h2>
+
+            <div id="answer-buttons">
+            </div>
+
+            <button id="next-btn">
+                Next
+            </button>
+
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen"
+        class="hide">
+
+            <h2 id="score-text">
+            </h2>
+
+            <button id="restart-btn">
+                Reattempt Quiz
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
